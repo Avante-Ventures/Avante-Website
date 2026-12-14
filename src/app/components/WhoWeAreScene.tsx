@@ -96,11 +96,11 @@ export const OPERATORS: Operator[] = [
     coord: "37°23′N",
     accent: "#8b8ed8",
     fact: {
-      en: "Co-founder of Mahway. Former VP at 500 Global; founder & CEO of O.school.",
-      pt: "Cofundadora da Mahway. Ex-VP na 500 Global; fundadora e CEO da O.school.",
-      es: "Cofundadora de Mahway. Ex-VP en 500 Global; fundadora y CEO de O.school.",
+      en: "Co-founder of Mahway and inDinero. Former VP at 500 Global.",
+      pt: "Cofundadora da Mahway e da inDinero. Ex-VP na 500 Global.",
+      es: "Cofundadora de Mahway e inDinero. Ex-VP en 500 Global.",
     },
-    companies: ["Mahway", "500 Global", "O.school"],
+    companies: ["Mahway", "500 Global", "inDinero"],
     highlight: { value: "$100M+", label: { en: "USD coached", pt: "USD em coaching", es: "USD en coaching" } },
   },
   {
@@ -146,7 +146,6 @@ const COMPANY_URLS: Record<string, string> = {
   "Mahway": "https://mahway.com/",
   "inDinero": "https://www.indinero.com/",
   "500 Global": "https://500.co/",
-  "O.school": "https://www.o.school/",
   "Forbes 30 Under 30": "https://www.forbes.com/profile/jessica-ma/",
   "YPO": "https://www.ypo.org/",
   "Futureproofing.dev": "https://futureproofing.dev",

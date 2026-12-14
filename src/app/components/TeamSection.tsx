@@ -57,7 +57,6 @@ const TeamSectionComponent = () => {
       image: imgAndreaBarrica,
       highlights: [
         'Former VP at 500 Startups (500 Global)',
-        'CEO of O.school',
         'Co-founder of inDinero'
       ],
       accentColor: '#E6C54C'

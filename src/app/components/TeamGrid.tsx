@@ -27,7 +27,7 @@ export function TeamGrid() {
       name: 'Andrea Barrica',
       role: 'Co-Founder & Operating Partner',
       roleColor: '#98509A',
-      trackRecord: 'Previously: YC W14, founded O.school',
+      trackRecord: 'Previously: co-founded inDinero, VP at 500 Global',
       photo: andreaBarricaImg,
       linkedin: 'https://www.linkedin.com/in/andreabarrica/'
     },
