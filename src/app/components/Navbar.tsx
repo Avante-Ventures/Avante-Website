@@ -177,6 +177,7 @@ export function Navbar() {
           {/* Lockup: links to home with current locale */}
           <Link
             to={`/${language}`}
+            reloadDocument
             aria-label="Avante — Home"
             style={{ textDecoration: 'none', display: 'inline-flex' }}
           >

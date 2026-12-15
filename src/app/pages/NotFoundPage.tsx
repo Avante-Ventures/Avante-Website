@@ -93,6 +93,7 @@ export default function NotFoundPage() {
 
       <Link
         to={`/${language}`}
+        reloadDocument
         style={{
           marginTop: '8px',
           padding: '14px 22px',

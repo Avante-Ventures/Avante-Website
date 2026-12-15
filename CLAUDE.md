@@ -32,6 +32,18 @@ Search Console submitted by hand.
 > Note the `|| true` — an IndexNow failure will not fail the build, and will not be loud.
 > If indexing looks stale, check the build log rather than assuming the ping fired.
 
+## The home page is a static page, not a React route
+
+Since 2026-12-15 the page served at `/en`, `/pt` and `/es` is a standalone HTML page.
+
+- **Source:** `home/template.html` holds the markup, the CSS and the vanilla JS, written in English. `home/strings.mjs` holds the Portuguese and Spanish copy. Media lives in `public/home/`.
+- **Build:** `scripts/build-home.mjs` runs after the prerender and overwrites `dist/<locale>/index.html`. It keeps the head tags of the prerendered React home (title, meta, canonical, hreflang, JSON-LD, Google Analytics, Vercel scripts) and drops the app bundle.
+- **`src/app/pages/HomePage.tsx` still exists.** It renders in `pnpm dev` and during the prerender, and its `SEOHelmet` values are the live ones, but visitors never see its body. To change what visitors see on the home, edit `home/`, not `HomePage.tsx`.
+- **Links to the home from React pages use `reloadDocument`**, so they load the static page and not the old React home. Keep that on any new link to `/<locale>`.
+- **A translation key in `home/strings.mjs` that no longer matches the template fails the build on purpose.** After a copy edit in the template, update the same key in both languages.
+- **Local preview without a full build:** make a folder with `en/index.html`, `pt/index.html` and `es/index.html` (a saved copy of the live pages works), copy `public/home` into it as `home/`, then run `HOME_DIST=<folder> node scripts/build-home.mjs` and serve the folder.
+- The team shown on the home is a third hand-kept copy of the bios (see "Team section" below).
+
 ## Team section
 
 Lives in `src/app/components/WhoWeAreScene.tsx`, in the `OPERATORS[]` array.

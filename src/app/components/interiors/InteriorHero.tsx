@@ -44,7 +44,7 @@ export function InteriorHero({ kind, eyebrow, title, description, children }: { 
     </div>
     {!photo && <InteriorSculpture mode={kind === 'principles' ? 'process' : 'gallery'} />}
     <div className="interior-hero-content">
-      <Link className="interior-breadcrumb" to={`/${language}`}>{labels[0]} <span>/</span> {eyebrow}</Link>
+      <Link className="interior-breadcrumb" to={`/${language}`} reloadDocument>{labels[0]} <span>/</span> {eyebrow}</Link>
       <h1>{title}</h1><p>{description}</p>
       {children ?? <a className="interior-link" href="#page-content">{labels[{ studio: 1, ventures: 2, investors: 3, principles: 4 }[kind]]} <span>↓</span></a>}
     </div>
