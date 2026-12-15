@@ -3,7 +3,7 @@ import { VENTURES, type VentureKind } from './ventures';
 // Scope sources: ../TEAM-FACTS.md and ../CLAUDE.md.
 // Public product evidence: AlphaJuri components/how-it-works.tsx and
 // app/(site)/sobre/page.tsx; WIR src/home-shift.jsx and src/solutions.jsx;
-// CRIA criabrazil.com home (services) and /work case pages.
+// CRIA criabrazil.com/lista-de-espera (problem, system walkthrough, FAQ).
 // Describe inspectable workflows, without implying customer or revenue results.
 const COPY = {
   en: {
@@ -20,9 +20,9 @@ const COPY = {
       'WIR presents Smart Sales for distribution and Underwriter Intelligence for quoting. Its public product pages show how submissions, prioritization and risk policies connect to existing systems.',
     ],
     brand: [
-      'A company can have a real product and still lose the sale: buyers do not understand what it does, the website does not explain it, and the right people never hear about it.',
-      'Product and engineering for CRIA, an Avante venture. CRIA’s public work includes AlphaJuri’s visual identity, WIR’s website direction and Avante’s editorial content.',
-      'The website presents three connected services: positioning and identity, websites and content, and go-to-market and lead generation. Its work pages show the brand board behind each project.',
+      'A professional who runs a practice hires an agency or a freelancer and still ends up managing the marketing. Posts arrive late, videos sit in editing, and the monthly report counts likes without saying how many clients came in.',
+      'Product and engineering for CRIA, an Avante venture. The platform is in pre-launch: the waitlist is open and access will be released in small groups.',
+      'The website walks through the system with an example client: an intake conversation, then the brand, the website, a weekly plan, posts, videos and a report. A marketing manager and six specialists, all AI, do the work, and the professional approves it in the app or on WhatsApp.',
     ],
   },
   pt: {
@@ -39,9 +39,9 @@ const COPY = {
       'A WIR apresenta Smart Sales para distribuição e Underwriter Intelligence para cotações. As páginas públicas mostram como propostas, priorização e políticas de risco se conectam aos sistemas existentes.',
     ],
     brand: [
-      'Uma empresa pode ter um produto real e ainda assim perder a venda: o comprador não entende o que ela faz, o site não explica e as pessoas certas nunca ficam sabendo.',
-      'Produto e engenharia para a CRIA, um venture da Avante. O trabalho público da CRIA inclui a identidade visual da AlphaJuri, a direção do site da WIR e o conteúdo editorial da Avante.',
-      'O site apresenta três serviços conectados: posicionamento e identidade, sites e conteúdo, e go-to-market e geração de leads. As páginas de trabalho mostram o brand board por trás de cada projeto.',
+      'Quem cuida do próprio consultório ou escritório contrata agência ou freelancer e continua cuidando do marketing sozinho. O post atrasa, o vídeo fica parado na edição e o relatório do mês fala de curtidas sem dizer quantos clientes chegaram.',
+      'Produto e engenharia para a CRIA, um venture da Avante. A plataforma está em pré-lançamento: a lista de espera está aberta e o acesso será liberado em grupos pequenos.',
+      'O site mostra o sistema funcionando com um cliente de exemplo: a conversa de entrada e, em seguida, a marca, o site, o plano da semana, os posts, os vídeos e o relatório. Uma gerente de marketing e seis especialistas, todos de IA, fazem o trabalho, e o profissional aprova pelo app ou pelo WhatsApp.',
     ],
   },
   es: {
@@ -58,9 +58,9 @@ const COPY = {
       'WIR presenta Smart Sales para distribución y Underwriter Intelligence para cotizaciones. Sus páginas públicas muestran cómo las solicitudes, la priorización y las políticas de riesgo se conectan a los sistemas existentes.',
     ],
     brand: [
-      'Una empresa puede tener un producto real y aun así perder la venta: el comprador no entiende qué hace, el sitio no lo explica y las personas correctas nunca se enteran.',
-      'Producto e ingeniería para CRIA, una empresa de Avante. El trabajo público de CRIA incluye la identidad visual de AlphaJuri, la dirección del sitio de WIR y el contenido editorial de Avante.',
-      'El sitio presenta tres servicios conectados: posicionamiento e identidad, sitios y contenido, y go-to-market y generación de leads. Las páginas de trabajo muestran el brand board detrás de cada proyecto.',
+      'Quien lleva su propio consultorio o despacho contrata una agencia o un freelancer y sigue ocupándose del marketing. La publicación se retrasa, el video queda detenido en edición y el informe del mes habla de «me gusta» sin decir cuántos clientes llegaron.',
+      'Producto e ingeniería para CRIA, una empresa de Avante. La plataforma está en prelanzamiento: la lista de espera está abierta y el acceso se habilitará en grupos pequeños.',
+      'El sitio muestra el sistema en funcionamiento con un cliente de ejemplo: la conversación inicial y, después, la marca, el sitio, el plan de la semana, las publicaciones, los videos y el informe. Una gerente de marketing y seis especialistas, todos de IA, hacen el trabajo, y el profesional lo aprueba en la app o por WhatsApp.',
     ],
   },
 };

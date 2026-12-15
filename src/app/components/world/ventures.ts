@@ -3,7 +3,8 @@ export type VentureKind = 'legal' | 'risk' | 'brand';
 // How each official mark is extruded. Depth and bevel are in the logo SVG's own
 // units; the resting tilt is in radians. `gradient` says how faces take colour
 // from the SVG's gradients; without it every face uses the flat `face` colour.
-// `depthStep` makes each later path shallower, so nested shapes read as steps.
+// `depthStep` makes each later path shallower, so nested shapes read as steps;
+// a negative step makes each later path stand prouder, so letters rise off a tile.
 type VentureScene = {
   depth: number; bevelThickness: number; bevelSize: number; depthStep?: number;
   restingX: number; restingY: number;
@@ -36,10 +37,10 @@ export const VENTURES: Record<VentureKind, VentureBrand> = {
   },
   brand: {
     name: 'CRIA', label: 'CRIA', slug: 'cria', url: 'https://www.criabrazil.com/', domain: 'criabrazil.com',
-    logo: '/world-assets/cria-mark.svg', preview: '/world-assets/cria-mark.svg', previewSize: [1024, 1024],
+    logo: '/world-assets/cria-mark.svg', preview: '/world-assets/cria-mark.svg', previewSize: [512, 512],
     website: '/world-assets/cria-website', height: 558,
-    wordmark: { src: '/world-assets/cria-wordmark.svg', width: 2370, height: 758 },
-    scene: { depth: 130, depthStep: 38, bevelThickness: 7, bevelSize: 4, restingX: -.1, restingY: .32, face: '#ff510a', edge: '#d2470c', metalness: .42, roughness: .4 },
+    wordmark: { src: '/world-assets/cria-wordmark.svg', width: 936, height: 374 },
+    scene: { depth: 52, depthStep: -12, bevelThickness: 3.5, bevelSize: 2, restingX: -.1, restingY: .32, face: '#4f3bff', edge: '#2f22b4', metalness: .42, roughness: .4, gradient: 'by-class' },
   },
 };
 

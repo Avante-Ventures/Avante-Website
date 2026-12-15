@@ -83,13 +83,13 @@ const VENTURES: Venture[] = [
     name: 'CRIA',
     url: VENTURE_BRANDS.brand.url,
     description: {
-      en: 'Brand strategy, content and go-to-market execution for companies that need the right buyers to understand and find them.',
-      pt: 'Estratégia de marca, conteúdo e execução de go-to-market para empresas que precisam ser compreendidas e encontradas pelos compradores certos.',
-      es: 'Estrategia de marca, contenido y ejecución de go-to-market para empresas que necesitan que los compradores correctos las entiendan y las encuentren.',
+      en: 'AI marketing platform for professionals in Brazil who run their own practice. An AI team builds the brand and the website, produces posts and videos, and publishes them. In pre-launch, with an open waitlist.',
+      pt: 'Plataforma de marketing com IA para profissionais no Brasil que cuidam do próprio consultório ou escritório. Uma equipe de IA cria a marca e o site, produz posts e vídeos e publica tudo. Em pré-lançamento, com lista de espera aberta.',
+      es: 'Plataforma de marketing con IA para profesionales en Brasil que llevan su propio consultorio o despacho. Un equipo de IA crea la marca y el sitio, produce publicaciones y videos, y los publica. En prelanzamiento, con lista de espera abierta.',
     },
     status: 'cohort1',
-    accent: '#FF510A',
-    tag: 'Brand & Go-to-market',
+    accent: '#8B7DFF',
+    tag: 'AI Marketing',
   },
   {
     name: 'FutureProofing Brazil',
@@ -453,6 +453,7 @@ function VentureCard({ venture, body, language }: { venture: Venture; body: stri
   const t: Translate = (en, pt, es) => ({ en, pt, es })[language]
   const tags: Record<string, [string, string, string]> = {
     'AI Engineering': ['AI engineering', 'Engenharia de IA', 'Ingeniería de IA'],
+    'AI Marketing': ['AI marketing', 'Marketing com IA', 'Marketing con IA'],
     'Real Estate Auctions': ['Real estate auctions', 'Leilões imobiliários', 'Subastas inmobiliarias'],
     'Tech Holding': ['Technology holding', 'Holding de tecnologia', 'Holding de tecnología'],
     'Maintenance SaaS': ['Maintenance software', 'Software de manutenção', 'Software de mantenimiento'],
