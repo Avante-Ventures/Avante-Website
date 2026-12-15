@@ -103,18 +103,6 @@ const VENTURES: Venture[] = [
     tag: 'AI Engineering',
     est: 'Est. 2024',
   },
-  // ─────────── DISCOVERY ───────────
-  {
-    name: 'BR Auction Intel',
-    description: {
-      en: 'Builds in real estate auctions: scraping, enriching, and scoring properties, where the dataset compounds as coverage grows.',
-      pt: 'Constrói em leilões imobiliários: scrape, enriquecimento e scoring de imóveis, onde o conjunto de dados melhora conforme a cobertura cresce.',
-      es: 'Inteligencia para subastas inmobiliarias en Brasil. Recopila, enriquece y evalúa información de propiedades.',
-    },
-    status: 'discovery',
-    accent: '#B05B8D',
-    tag: 'Real Estate Auctions',
-  },
   // ─────────── PARTNER CO-FOUNDED ───────────
   {
     name: 'Bamboo DCM',
@@ -454,7 +442,6 @@ function VentureCard({ venture, body, language }: { venture: Venture; body: stri
   const tags: Record<string, [string, string, string]> = {
     'AI Engineering': ['AI engineering', 'Engenharia de IA', 'Ingeniería de IA'],
     'AI Marketing': ['AI marketing', 'Marketing com IA', 'Marketing con IA'],
-    'Real Estate Auctions': ['Real estate auctions', 'Leilões imobiliários', 'Subastas inmobiliarias'],
     'Tech Holding': ['Technology holding', 'Holding de tecnologia', 'Holding de tecnología'],
     'Maintenance SaaS': ['Maintenance software', 'Software de manutenção', 'Software de mantenimiento'],
     'Retail Tech': ['Retail technology', 'Tecnologia para varejo', 'Tecnología para comercios'],

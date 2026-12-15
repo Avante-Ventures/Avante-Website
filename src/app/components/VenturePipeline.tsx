@@ -36,20 +36,10 @@ export function VenturePipeline() {
       ],
       color: '#ec5f72',
     },
-    {
-      name: t('Real estate data', 'Dados imobiliários', 'Datos inmobiliarios'),
-      tagline: t('What makes an auction opportunity legible?', 'O que torna uma oportunidade de leilão compreensível?', '¿Qué permite entender una oportunidad en una subasta?'),
-      bullets: [
-        t('Collecting fragmented property information', 'Reunir informações dispersas sobre imóveis', 'Reunir información dispersa sobre propiedades'),
-        t('Connecting listings with supporting records', 'Conectar anúncios a registros de apoio', 'Conectar anuncios con los registros disponibles'),
-        t('Making comparison and due diligence easier', 'Facilitar comparação e análise', 'Facilitar la comparación y el análisis'),
-      ],
-      color: '#3a2f8f',
-    },
   ]
 
   return (
-    <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
+    <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
       {pipelineVentures.map((venture, index) => {
         return (
           <div
