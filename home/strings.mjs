@@ -31,7 +31,6 @@ export const STRINGS = {
       'A Avante Ventures é um venture builder que constrói empresas AI-native no Brasil e na América Latina.',
     'See the companies': 'Conheça as empresas',
     'Built with Avante': 'Construído com a Avante',
-    'with AXA': 'com a AXA',
     'Scroll': 'Role',
     'The Ponte Estaiada in São Paulo at golden hour': 'A Ponte Estaiada em São Paulo ao entardecer',
 
@@ -182,7 +181,6 @@ export const STRINGS = {
       'Avante Ventures es un venture builder que construye empresas AI-native en Brasil y Latinoamérica.',
     'See the companies': 'Conoce las empresas',
     'Built with Avante': 'Construido con Avante',
-    'with AXA': 'con AXA',
     'Scroll': 'Desplázate',
     'The Ponte Estaiada in São Paulo at golden hour': 'El Ponte Estaiada en São Paulo al atardecer',
 
